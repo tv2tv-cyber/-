@@ -1,0 +1,180 @@
+{
+ "title": "스카이포장중기 보유장비",
+ "updated": "2026-12-28",
+ "items": [
+  {
+   "number": "01",
+   "name": "피니셔",
+   "category": "포설",
+   "description": "아스콘을 펼치는 포설 장비",
+   "note": "작업 폭과 진입 공간을 확인해 상담합니다.",
+   "images": [
+    {
+     "caption": "피니셔 포설 현장 · 2026.10.29",
+     "alt": "피니셔 포설 현장",
+     "thumb": "assets/equipment/thumb/eq-01-1.webp",
+     "full": "assets/equipment/full/eq-01-1.webp",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "caption": "피니셔 · 기존 장비 사진",
+     "alt": "피니셔 실제 보유장비 사진",
+     "thumb": "assets/equipment/thumb/eq-01-2.webp",
+     "full": "assets/equipment/full/eq-01-2.webp",
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "number": "02",
+   "name": "미니피니셔",
+   "category": "포설",
+   "description": "좁은 구간의 아스콘 포설",
+   "note": "HANTA F14C · F1741CZ / 임대 조건 협의",
+   "images": [
+    {
+     "caption": "미니피니셔 보유장비",
+     "alt": "미니피니셔 대표사진",
+     "thumb": "assets/equipment/thumb/eq-02-1.webp",
+     "full": "assets/equipment/full/eq-02-1.webp",
+     "w": 1200,
+     "h": 902
+    }
+   ]
+  },
+  {
+   "number": "03",
+   "name": "마가담",
+   "category": "다짐",
+   "description": "포장면 다짐 장비",
+   "note": "현장 조건에 따른 장비 구성을 상담합니다.",
+   "images": [
+    {
+     "caption": "마가담 현장 장비 · 2026.10.29",
+     "alt": "마가담 현장 장비",
+     "thumb": "assets/equipment/thumb/eq-03-1.webp",
+     "full": "assets/equipment/full/eq-03-1.webp",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "caption": "마가담 · 기존 장비 사진",
+     "alt": "마가담 실제 보유장비 사진",
+     "thumb": "assets/equipment/thumb/eq-03-2.webp",
+     "full": "assets/equipment/full/eq-03-2.webp",
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "number": "04",
+   "name": "타이어롤러",
+   "category": "다짐",
+   "description": "타이어를 이용한 다짐",
+   "note": "배차 일정과 운송 조건을 확인합니다.",
+   "images": [
+    {
+     "caption": "타이어롤러 보유장비",
+     "alt": "타이어롤러 대표사진",
+     "thumb": "assets/equipment/thumb/eq-04-1.webp",
+     "full": "assets/equipment/full/eq-04-1.webp",
+     "w": 900,
+     "h": 1200
+    },
+    {
+     "caption": "타이어롤러 보유장비",
+     "alt": "타이어롤러 추가사진 1",
+     "thumb": "assets/equipment/thumb/eq-04-1.webp",
+     "full": "assets/equipment/full/eq-04-1.webp",
+     "w": 900,
+     "h": 1200
+    },
+    {
+     "caption": "타이어롤러 · 기존 장비 사진",
+     "alt": "타이어롤러 실제 보유장비 사진",
+     "thumb": "assets/equipment/thumb/eq-04-3.webp",
+     "full": "assets/equipment/full/eq-04-3.webp",
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "number": "05",
+   "name": "단뎀",
+   "category": "다짐",
+   "description": "포장면 다짐 · 마무리",
+   "note": "작업 구간과 필요한 장비를 상담합니다.",
+   "images": [
+    {
+     "caption": "단뎀 현장 장비 · 2026.10.29",
+     "alt": "단뎀 현장 장비",
+     "thumb": "assets/equipment/thumb/eq-05-1.webp",
+     "full": "assets/equipment/full/eq-05-1.webp",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "caption": "단뎀 다짐 현장 · 2026.10.29",
+     "alt": "단뎀 다짐 현장",
+     "thumb": "assets/equipment/thumb/eq-05-2.webp",
+     "full": "assets/equipment/full/eq-05-2.webp",
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "number": "06",
+   "name": "콤비롤러",
+   "category": "다짐",
+   "description": "다짐 · 마무리 장비",
+   "note": "현장에 맞는 사용 조건을 협의합니다.",
+   "images": [
+    {
+     "caption": "콤비롤러 장비 전경",
+     "alt": "콤비롤러 장비 전경",
+     "thumb": "assets/equipment/thumb/eq-06-1.webp",
+     "full": "assets/equipment/full/eq-06-1.webp",
+     "w": 1051,
+     "h": 964
+    },
+    {
+     "caption": "시설하우스 내부의 콤비롤러",
+     "alt": "시설하우스 내부의 콤비롤러",
+     "thumb": "assets/equipment/thumb/eq-06-2.webp",
+     "full": "assets/equipment/full/eq-06-2.webp",
+     "w": 700,
+     "h": 525
+    },
+    {
+     "caption": "야외 작업 구간의 콤비롤러",
+     "alt": "야외 작업 구간의 콤비롤러",
+     "thumb": "assets/equipment/thumb/eq-06-3.webp",
+     "full": "assets/equipment/full/eq-06-3.webp",
+     "w": 525,
+     "h": 700
+    }
+   ]
+  },
+  {
+   "number": "07",
+   "name": "비후다",
+   "category": "기타",
+   "description": "세부 장비 및 이용 조건 문의",
+   "note": "사진은 상담 시 안내해 드립니다.",
+   "images": []
+  },
+  {
+   "number": "08",
+   "name": "유제",
+   "category": "기타",
+   "description": "관련 장비 및 작업 내용 문의",
+   "note": "사진은 상담 시 안내해 드립니다.",
+   "images": []
+  }
+ ]
+}
