@@ -32,7 +32,7 @@ NAV = [
 
 PAGES = [
     dict(key="index", file="index.html", title="아스콘포장.com | 스카이포장중기 · 아스콘 포장 시공·장비임대 · 아스콘 정보",
-         desc="스카이포장중기 공식 홈페이지. 아스콘 시세, 물량·비용 계산기, 전국(수도권) 아스콘 공장 찾기, 보유장비(미니피니셔 등) 임대 안내, 시공사진 205장, 아스콘 포장 가이드를 한곳에서.",
+         desc="스카이포장중기 공식 홈페이지. 아스콘 시세, 물량·비용 계산기, 전국(수도권) 아스콘 공장 찾기, 보유장비(미니피니셔 등) 임대 안내, 전체 시공사진, 아스콘 포장 가이드를 한곳에서.",
          scripts=["data/photos.js", "assets/js/common.js"]),
     dict(key="prices", file="prices.html", title="아스콘 시세 — 배합·규격별 단가와 기준일 | 아스콘포장.com",
          desc="아스콘 최근 시세(표층 WC-2, 기층 BB-2, 순환아스콘)와 조달청 다수공급자계약 단가, 지역별 시세를 출처·기준일과 함께 정리했습니다.",
@@ -46,8 +46,8 @@ PAGES = [
     dict(key="equipment", file="equipment.html", title="보유장비·임대 — 피니셔·미니피니셔·롤러 | 스카이포장중기",
          desc="스카이포장중기 보유장비 8종(피니셔, 미니피니셔 HANTA F14C·F1741CZ, 마가담, 타이어롤러, 단뎀, 콤비롤러, 비후다, 유제)의 용도·사진과 임대 안내.",
          scripts=["data/equipment-data.js", "assets/js/common.js", "assets/js/equipment.js"]),
-    dict(key="photos", file="photos.html", title="시공사진 205장 — 날짜별 현장 기록 | 스카이포장중기",
-         desc="스카이포장중기가 직접 찍은 아스콘 포장 시공사진 205장을 날짜별로 정리했습니다. 포설·다짐·미니피니셔·롤러 작업 현장.",
+    dict(key="photos", file="photos.html", title="전체 시공사진 — 날짜별 현장 기록 | 스카이포장중기",
+         desc="스카이포장중기가 직접 찍은 아스콘 포장 전체 시공사진을 날짜별로 정리했습니다. 포설·다짐·미니피니셔·롤러 작업 현장.",
          scripts=["data/photos.js", "assets/js/common.js", "assets/js/gallery.js"]),
     dict(key="guide", file="guide.html", title="아스콘 포장 가이드 — 배합 종류·두께·시공 순서·동절기 | 아스콘포장.com",
          desc="아스콘 배합 종류(WC·MC·BB) 차이, 표층 두께 기준, 절단·프라임코트·포설·다짐·이음 순서, 기온 5℃ 동절기 시공 기준, 자주 묻는 질문을 국가건설기준(KCS·KDS) 근거와 함께 정리.",

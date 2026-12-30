@@ -77,7 +77,7 @@
     });
 
     gallery.replaceChildren(frag);
-    countEl.textContent = '전체 ' + photos.length + '장 · 지금 ' + visible.length + '장 표시';
+    countEl.textContent = '전체 시공사진 · 지금 ' + visible.length + '장 표시';
     moreWrap.hidden = visible.length >= list.length;
   }
 
