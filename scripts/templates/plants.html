@@ -1,0 +1,60 @@
+<div class="wrap">
+  <nav class="crumb" aria-label="위치"><a href="index.html">홈</a> › 아스콘 공장 찾기</nav>
+  <header class="page-head">
+    <p class="eyebrow"><span></span>아스콘 공장 찾기 · 수도권</p>
+    <h1>아스콘 공장 찾기</h1>
+    <p class="lead">경기·인천 지역에 등록된 아스콘 공장의 <strong>상호·소재지·대표전화</strong>를 정리했습니다. 아스콘은 만든 뒤 식기 전에 실어야 해서 <b>가까운 공장</b>이 유리합니다. 전화번호는 공개 자료 기준이니 방문·거래 전에 한 번 더 확인하세요.</p>
+    <div class="pill-row">
+      <span class="pill dark">경기 58곳</span>
+      <span class="pill dark">인천 25곳</span>
+      <span class="pill">서울 0곳 (등록 공장 없음)</span>
+      <span class="pill">기준일 2026.12.30</span>
+    </div>
+  </header>
+</div>
+
+<section class="wrap section" aria-labelledby="list-title">
+  <h2 id="list-title">수도권 아스콘 공장 목록</h2>
+  <p class="desc">검색창에 상호나 동·읍·면 이름을 넣거나, 경기/인천 버튼으로 좁혀 볼 수 있습니다. 전화번호를 누르면 바로 전화가 걸립니다.</p>
+  <div class="plant-tools">
+    <label class="sr-only" for="plant-search">공장 검색</label>
+    <input id="plant-search" type="search" placeholder="상호·지역 검색 (예: 파주, 순환)" autocomplete="off">
+    <div class="seg" id="plant-region" role="group" aria-label="지역 선택">
+      <button type="button" data-region="전체" aria-pressed="true">전체</button>
+      <button type="button" data-region="경기" aria-pressed="false">경기</button>
+      <button type="button" data-region="인천" aria-pressed="false">인천</button>
+    </div>
+  </div>
+  <p class="plant-count" id="plant-count" role="status" aria-live="polite">목록을 불러오는 중…</p>
+
+  <div class="table-wrap" style="margin-top:8px">
+    <table class="data plants">
+      <thead><tr><th>지역</th><th>상호</th><th>소재지</th><th>대표전화</th><th>비고</th></tr></thead>
+      <tbody id="plant-tbody">
+{{PLANTS_ROWS}}
+      </tbody>
+    </table>
+  </div>
+  <p id="plant-empty" class="no-result" hidden>검색 결과가 없습니다. 다른 검색어를 넣어 보세요.</p>
+  <p class="table-note">출처: 한국산업단지공단 공장 등록정보를 기반으로 한 공개 목록(아스콘.com 「공장 찾기」 경기·인천 목록, 2026.12.30 조회). 소재지는 등록 주소의 동·읍·면이며, 괄호 내용은 같은 주소의 다른 제조 품목(예: 레미콘, 순환아스콘, 유화아스팔트)입니다. 등재된 공장이 모두 가열 아스콘을 생산한다고 단정할 수 없어 <b>아스콘 외 제품을 함께 만드는 곳</b>도 포함돼 있습니다. 폐쇄 표시된 1곳은 취소선으로 표시했습니다.</p>
+</section>
+
+<section class="wrap section" aria-labelledby="tip-title">
+  <h2 id="tip-title">공장을 고를 때 확인할 것</h2>
+  <div class="prose">
+    <ul>
+      <li><b>운반 시간</b> — 가열 아스콘은 생산 후 온도가 내려가면 쓸 수 없습니다. 포설 현장까지의 거리와 시간이 짧은 공장이 유리합니다. 상차 후 현장 도착까지 걸리는 시간을 공장·운송 기사와 미리 맞추세요.</li>
+      <li><b>규격</b> — 표층 WC-2, 기층 BB-2처럼 규격별로 생산 여부와 단가가 다릅니다. 필요한 배합과 수량(톤)을 먼저 정하세요. (<a href="guide.html#mix" style="text-decoration:underline">배합 종류 보기</a>)</li>
+      <li><b>수량</b> — 최소 주문 수량(예: 25톤)이 있는 곳이 있고, 소량은 운송비 비중이 커집니다. (<a href="calculator.html" style="text-decoration:underline">물량 계산기</a>)</li>
+      <li><b>순환아스콘 여부</b> — 재생골재를 섞은 순환아스콘은 새 아스콘보다 단가가 낮습니다. 현장 용도에 따라 선택하세요.</li>
+      <li><b>인도 조건</b> — 공장상차도(운반 별도)인지 현장하차도(운반 포함)인지 확인하세요. (<a href="prices.html" style="text-decoration:underline">시세 페이지</a>)</li>
+    </ul>
+  </div>
+  <div class="callout" style="margin-top:10px">
+    <strong>중개·알선이 아닙니다.</strong> 이 목록은 공개된 공장 등록정보를 보기 좋게 정리한 것입니다. 스카이포장중기는 공장에 아스콘을 발주해야 하는 시공·장비 임대 문의를 상담합니다. 특정 공장의 현재 재고·당일 생산 가능 여부는 전화로 문의해야 합니다. 경기·인천 밖 다른 지역 공장은 <a href="https://xn--9t4b11cg0n.com/plants" target="_blank" rel="noopener" style="text-decoration:underline">아스콘.com 공장 찾기 ↗</a>에서 확인할 수 있습니다.
+  </div>
+  <div class="btn-row" style="margin-top:14px">
+    <a class="btn primary" href="tel:01039226665">아스콘 포장·장비 문의 010-3922-6665</a>
+    <a class="btn outline" href="prices.html">아스콘 시세 보기</a>
+  </div>
+</section>

@@ -1,105 +1,66 @@
-# 스카이포장중기 · 아스콘포장.com — 정적 홈페이지 (GitHub Pages용)
+# 아스콘포장.com v2 — 스카이포장중기 정보형 홈페이지
 
-`아스콘포장.com` 공개 페이지 백업(2026-12-28)을 바탕으로 만든 **정적 홈페이지**입니다.
-서버·데이터베이스·로그인 없이 GitHub Pages에서 0원으로 운영할 수 있습니다.
+2026-12-30 제작. 2026-12-28~29 제작한 한 페이지 홈페이지(v1)를 대신해, 정보 구성과 밀도를 높여 **멀티 페이지**로 다시 만든 정적 사이트입니다.
+빌드 도구·서버 없이 GitHub Pages에서 그대로 뜨는 순수 HTML/CSS/JS이며, 폴더를 열어 `index.html`을 바로 열어도(file://) 사진·계산기가 동작합니다.
 
-## 폴더 구성
+## 페이지
+
+| 파일 | 내용 |
+|---|---|
+| `index.html` | 홈 — 무엇을 하는 곳인지, 정보 바로가기 6개, 물량 계산 예시, 최근 시공사진 6장, 서비스 소개 |
+| `prices.html` | 아스콘 시세 — 최근 7일 관급 평균(도착도), 지역별, 규격별 23종, 조달청 다수공급자계약 사례, 혁신장터, 출처·기준일, 확인 못 한 항목 |
+| `calculator.html` | 물량·비용 계산기 — 길이×폭×두께 → 면적·체적·톤수·덤프 대수·자재비 참고. 계산식·검산표 공개 |
+| `plants.html` | 아스콘 공장 찾기 — 경기 58곳·인천 25곳(상호·소재지·대표전화), 검색·지역 필터 |
+| `equipment.html` | 보유장비 8종 — 기존 `data/equipment.json`과 `assets/equipment/` 사진 활용, 용도·참고 제원·임대 안내 |
+| `photos.html` | 시공사진 205장 — 기존 사진 그대로, 날짜별 묶음·날짜 선택·더 보기·라이트박스(좌우 밀기) |
+| `guide.html` | 아스콘 포장 가이드 — 층 구조, 배합 종류(WC/MC/BB), 두께 기준, 시공 순서, 동절기(5℃), 품질·이음, FAQ |
+| `contact.html` | 문의 — 전화·문자, 준비물 체크리스트, 문자 문의 문구 만들기(휴대폰 안에서만 처리) |
+
+## 구조
 
 ```
-index.html                 홈페이지 본문 (단일 페이지)
-CNAME                      사용자 도메인: xn--9t4b11ciwcivmp1f.com
-.nojekyll                  GitHub Pages에서 Jekyll 처리 건너뛰기
-favicon.svg / robots.txt / sitemap.xml
-assets/
-  css/style.css            스타일 (외부 CDN 없음)
-  js/app.js                장비·시공사진 렌더링, 날짜 필터, 더 보기, 라이트박스
-  hero.webp, mini-finisher.webp, og-image.jpg
-  equipment/thumb/*.webp   보유장비 썸네일 (긴 변 최대 560px)
-  equipment/full/*.webp    보유장비 큰 사진 (긴 변 최대 1200px)
-  photos/thumb/*.webp      시공사진 썸네일 (긴 변 최대 560px, 품질 75)
-  photos/full/*.webp       시공사진 큰 사진 (긴 변 최대 1200px, 품질 78)
-data/
-  photos.json              시공사진 목록 (최신순 200장)
-  equipment.json           보유장비 8종
-scripts/
-  add_photo.py             새 현장 사진 추가 도우미
+저장소 루트/
+├─ *.html                 ← 생성된 정적 페이지 (배포 대상)
+├─ CNAME / .nojekyll / robots.txt / sitemap.xml / favicon.svg→assets/
+├─ assets/
+│  ├─ css/style.css       단일 CSS (모바일 우선, 390px ~ 1440px)
+│  ├─ js/common.js        라이트박스·토스트·연도·전화번호 복사·홈 최근 사진
+│  ├─ js/gallery.js       시공사진(날짜별 그룹·필터·더 보기)
+│  ├─ js/equipment.js     장비 사진 크게 보기·분류 필터
+│  ├─ js/calculator.js    물량·자재비 계산기
+│  ├─ js/plants.js        공장 검색·지역 필터
+│  ├─ js/contact.js       문자 문의 문구 만들기
+│  ├─ photos/{thumb,full}/    시공사진 205장 (기존 그대로)
+│  ├─ equipment/{thumb,full}/ 보유장비 사진 12장 (기존 그대로)
+│  ├─ hero.webp · mini-finisher.webp · og-image.jpg · favicon.svg (기존 그대로)
+├─ data/
+│  ├─ photos.json / photos.js        시공사진 목록 205건 (+ scripts/add_photo.py가 둘 다 갱신)
+│  ├─ equipment.json / equipment-data.js  보유장비 8종
+│  ├─ plants.json                    경기·인천 공장 83곳
+│  └─ sources.md                     출처·기준일·확인 못 한 항목 기록 (검증용)
+└─ scripts/
+   ├─ build_site.py        templates/ + data/plants.json → *.html, sitemap.xml 재생성
+   ├─ templates/           base.html + 페이지별 본문 조각
+   ├─ check_links.py       로컬 링크·이미지·앵커 점검
+   └─ add_photo.py         새 현장 사진 추가 도우미 (기존 것 + photos.js 갱신)
 ```
 
-## 로컬에서 미리보기
+## 미리보기
 
-이 폴더에서 간단한 웹 서버를 띄운 뒤 브라우저로 엽니다. (파일을 직접 두 번 클릭하면
-`data/*.json`을 읽지 못해 목록이 비어 보입니다.)
+- 파일 탐색기에서 `index.html`을 열면 바로 보입니다(상대경로만 사용, fetch 없음).
+- 복잡한 확인: 폴더에서 `python3 -m http.server 8000` → `http://localhost:8000/`.
 
-```bash
-python3 -m http.server 8000
-# 브라우저에서 http://localhost:8000/ 열기
-```
+## 고칠 때
 
-## 새 현장 사진 추가하기
+- 본문을 고친 뒤에는 `python3 scripts/build_site.py`로 HTML을 다시 만듭니다(직접 HTML을 고쳤다면 다시 빌드하면 덮어써집니다).
+- 공장 목록은 `data/plants.json`을 고치고 다시 빌드합니다.
+- 새 시공사진은 `python3 scripts/add_photo.py 사진.jpg --date 2026-12-31 --caption "캡션(지역명 없이)"`.
+- 링크 점검: `python3 scripts/check_links.py`.
+- **지역명 규칙**: 제목·설명·캡션에 동·역·구 이름을 넣지 않습니다. 사진 속 간판·역명·번호판·얼굴은 모자이크된 것만 씁니다.
+- **사업자 정보 자리**: 모든 페이지 발바닥글에 `<!-- 사업자 정보 자리 ... -->` 주석으로 표시. 사업자등록번호·대표자·주소를 확인한 뒤 주석을 풀어 넣습니다.
 
-사진은 **미리 모자이크(얼굴·번호판·간판)를 한 파일**로 준비하고, 설명(캡션)에는
-지역명(동·역 이름)을 넣지 않습니다.
+## 아직 하지 않은 일 (사용자 확인 후)
 
-```bash
-# 한 장 추가 (날짜는 오늘로 들어감)
-python3 scripts/add_photo.py 현장사진.jpg --caption "미니피니셔 아스콘 포설과 롤러 다짐"
-
-# 날짜 지정 / 여러 장 / 날짜 미확인
-python3 scripts/add_photo.py 1.jpg 2.jpg --date 2026-12-29 --caption "골목길 아스콘 포장"
-python3 scripts/add_photo.py 옛사진.jpg --undated --caption "하천변 산책로 포장"
-```
-
-이 스크립트가 하는 일:
-1. 사진을 EXIF 회전에 맞춰 세우고 썸네일(560px)·큰 사진(1200px) WebP로 저장
-2. `data/photos.json` 맨 위에 항목 추가 (`id`, `date`, `caption`, `thumb`, `full`, `w`, `h`)
-3. `sitemap.xml`의 `lastmod` 갱신
-
-그다음 변경 내용을 확인하고 커밋·푸시하면 홈페이지에 반영됩니다.
-
-```bash
-git add -A
-git commit -m "시공사진 N장 추가 (2026-12-29)"
-git push
-```
-
-직접 추가할 때는 `data/photos.json` 배열 맨 위에 아래 형식의 항목을 넣으면 됩니다.
-
-```json
-{
-  "id": "paving-20261229_143015",
-  "date": "2026-12-29",
-  "caption": "현장 설명",
-  "thumb": "assets/photos/thumb/파일이름.webp",
-  "full": "assets/photos/full/파일이름.webp",
-  "w": 1200,
-  "h": 900
-}
-```
-
-`date`가 빈 문자열(`""`)이면 "날짜 미확인"으로 분류됩니다.
-
-## 보유장비 바꾸기
-
-`data/equipment.json`의 `items` 배열을 고치면 보유장비 카드(이름·분류·설명·사진)가 바뀝니다.
-사진 파일은 `assets/equipment/thumb/`와 `assets/equipment/full/`에 같은 이름으로 넣습니다.
-
-## GitHub Pages 배포 (참고)
-
-```bash
-cd sky-paving-site
-git init -b main
-git add -A
-git commit -m "스카이포장중기 새 홈페이지"
-gh repo create sky-paving-site --public --source=. --remote=origin --push
-```
-
-GitHub 저장소 → **Settings → Pages**
-- Source: `Deploy from a branch`
-- Branch: `main` / 폴더 `/ (root)` → Save
-- Custom domain: `xn--9t4b11ciwcivmp1f.com` → Save
-- DNS 확인 후 **Enforce HTTPS** 체크
-
-가비아 DNS (도메인 DNS 관리) — *기존 홈페이지에서 새 홈페이지로 전환할 때만 변경*
-- A 레코드 (호스트 `@`): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-- AAAA 레코드 (선택): `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-- CNAME (호스트 `www`): `<GitHub아이디>.github.io`
+- GitHub 저장소 `tv2tv-cyber/-`의 `main` 브랜치에 반영했습니다.
+- GitHub Pages 활성화와 DNS 변경은 별도로 진행합니다.
+- `CNAME`은 기존과 같은 `xn--9t4b11ciwcivmp1f.com`입니다.

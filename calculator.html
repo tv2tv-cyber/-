@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="naver-site-verification" content="88901edf6b5fe23e8f16c2878ae249e281116c0b">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아스콘 물량·자재비 계산기 — 면적·톤수·덤프 대수 | 아스콘포장.com</title>
+<meta name="description" content="길이×폭×두께로 아스콘 면적(㎡), 체적(㎥), 중량(t), 15톤·25톤 덤프 대수와 자재비 참고 범위를 계산합니다. 계산식 공개.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#18342c">
+<link rel="canonical" href="https://xn--9t4b11ciwcivmp1f.com/calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="스카이포장중기">
+<meta property="og:title" content="아스콘 물량·자재비 계산기 — 면적·톤수·덤프 대수 | 아스콘포장.com">
+<meta property="og:description" content="길이×폭×두께로 아스콘 면적(㎡), 체적(㎥), 중량(t), 15톤·25톤 덤프 대수와 자재비 참고 범위를 계산합니다. 계산식 공개.">
+<meta property="og:url" content="https://xn--9t4b11ciwcivmp1f.com/calculator.html">
+<meta property="og:image" content="https://xn--9t4b11ciwcivmp1f.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아스콘 물량·자재비 계산기 — 면적·톤수·덤프 대수 | 아스콘포장.com">
+<meta name="twitter:description" content="길이×폭×두께로 아스콘 면적(㎡), 체적(㎥), 중량(t), 15톤·25톤 덤프 대수와 자재비 참고 범위를 계산합니다. 계산식 공개.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="header-top">
+    <a class="brand" href="index.html" aria-label="스카이포장중기 홈으로">
+      <span class="brand-mark" aria-hidden="true">S<span>///</span></span>
+      <span>스카이포장중기<small>SKY PAVING &amp; EQUIPMENT · 아스콘포장.com</small></span>
+    </a>
+    <a class="header-tel" href="tel:01039226665">☎ 010-3922-6665</a>
+  </div>
+  <nav class="tabs" aria-label="주요 메뉴">
+      <a href="index.html">홈</a>
+      <a href="prices.html">시세</a>
+      <a href="calculator.html" aria-current="page">물량 계산</a>
+      <a href="plants.html">공장</a>
+      <a href="equipment.html">장비</a>
+      <a href="photos.html">시공사진</a>
+      <a href="guide.html">가이드</a>
+      <a href="contact.html" class="tab-hot">문의</a>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" aria-label="위치"><a href="index.html">홈</a> › 물량·비용 계산기</nav>
+  <header class="page-head">
+    <p class="eyebrow"><span></span>물량 · 자재비 참고 계산기</p>
+    <h1>아스콘 물량 계산기</h1>
+    <p class="lead">현장의 <strong>길이 × 폭 × 두께</strong>만 넣으면 면적(㎡), 체적(㎥), 아스콘 중량(t), 15톤·25톤 덤프 대수, 자재비 참고 범위가 바로 나옵니다. 두께는 <b>다짐 후 설계 두께</b> 기준으로 입력하세요.</p>
+  </header>
+</div>
+
+<section class="wrap section" aria-labelledby="calc-title">
+  <div class="calc-layout">
+    <form id="calc-form" class="calc-form" novalidate aria-labelledby="calc-title">
+      <h2 id="calc-title" style="font-size:18px;margin-bottom:8px">현장 조건 입력</h2>
+      <div class="preset-row" role="group" aria-label="예시 값 넣기">
+        <button type="button" data-preset data-len="2000" data-wid="2" data-top="5" data-base="0">2km × 2m × 5cm</button>
+        <button type="button" data-preset data-len="20" data-wid="15" data-top="5" data-base="0">주차장 20×15m</button>
+        <button type="button" data-preset data-len="50" data-wid="3" data-top="5" data-base="0">골목길 50×3m</button>
+        <button type="button" data-preset data-len="10" data-wid="8" data-top="5" data-base="0">마당 10×8m</button>
+      </div>
+
+      <div class="pair">
+        <div class="field">
+          <label for="len">길이 (m)</label>
+          <input id="len" name="len" type="number" inputmode="decimal" min="0" step="any" value="2000" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="wid">폭 (m)</label>
+          <input id="wid" name="wid" type="number" inputmode="decimal" min="0" step="any" value="2" autocomplete="off">
+        </div>
+      </div>
+
+      <fieldset class="layer-box">
+        <legend>표층 (맨 위층)</legend>
+        <div class="pair">
+          <div class="field">
+            <label for="thick-top">두께 (cm)</label>
+            <input id="thick-top" name="thick-top" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="5">
+          </div>
+          <div class="field">
+            <label for="mix-top">배합 · 참고 단가</label>
+            <select id="mix-top">
+              <option value="166000">표층 WC-2 · 최근 관급 평균 166,000원/톤</option>
+              <option value="133430">표층 WC-2 · 수도권 다수공급자계약 133,430원/톤</option>
+              <option value="148110">표층 WC-2 · 1등급(중온·혁신장터) 148,110원/톤</option>
+              <option value="138000">순환 표층 WC-2 · 최근 관급 평균 138,000원/톤</option>
+              <option value="custom">직접 입력 (원/톤)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field" id="custom-top-wrap" hidden>
+          <label for="custom-top">표층 직접 입력 단가 (원/톤, 부가세 포함)</label>
+          <input id="custom-top" type="number" inputmode="numeric" min="0" step="100" placeholder="예: 166000">
+        </div>
+      </fieldset>
+
+      <fieldset class="layer-box">
+        <legend>기층 (선택 · 없으면 0)</legend>
+        <div class="pair">
+          <div class="field">
+            <label for="thick-base">두께 (cm)</label>
+            <input id="thick-base" name="thick-base" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="0">
+          </div>
+          <div class="field">
+            <label for="mix-base">배합 · 참고 단가</label>
+            <select id="mix-base">
+              <option value="134000">기층 BB-2 · 최근 관급 평균 134,000원/톤</option>
+              <option value="100520">기층 BB-2 · 수도권 다수공급자계약 100,520원/톤</option>
+              <option value="107000">순환 기층 BB-2 · 최근 관급 평균 107,000원/톤</option>
+              <option value="151000">중간층 MC-1 · 전국 계약단가 151,000원/톤</option>
+              <option value="custom">직접 입력 (원/톤)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field" id="custom-base-wrap" hidden>
+          <label for="custom-base">기층 직접 입력 단가 (원/톤, 부가세 포함)</label>
+          <input id="custom-base" type="number" inputmode="numeric" min="0" step="100" placeholder="예: 134000">
+        </div>
+      </fieldset>
+
+      <p id="calc-error" class="calc-error" role="alert" hidden></p>
+      <p class="note">단가 기준일 2026.12.30. 배합 단가의 출처는 <a href="prices.html#sources" style="text-decoration:underline">시세 페이지</a>에 있습니다.</p>
+    </form>
+
+    <section class="calc-result" id="calc-result" aria-live="polite" aria-labelledby="result-title">
+      <h2 id="result-title" style="font-size:18px;margin-bottom:10px">계산 결과</h2>
+      <div class="result-main">
+        <div><span>면적</span><b id="res-area">—</b></div>
+        <div><span>체적</span><b id="res-vol">—</b></div>
+        <div><span>아스콘 중량 (2.35t/㎥ 기준)</span><b id="res-ton">—</b></div>
+        <div><span>15톤 덤프</span><b id="res-dump15">—</b></div>
+      </div>
+      <div class="result-lines">
+        <div><span>표층</span><b id="res-line-top">—</b></div>
+        <div><span>기층</span><b id="res-line-base">—</b></div>
+        <div><span>25톤 덤프</span><b id="res-dump25">—</b></div>
+        <div><span>자재비 참고 합계 (VAT 포함)</span><b id="res-line-total-cost">—</b></div>
+        <div><span>면적당 자재비</span><b id="res-line-per-m2">—</b></div>
+      </div>
+      <p class="result-warn">※ 자재비만 계산한 참고값입니다. 운송비, 포설·다짐 장비대, 인건비, 절단·폐기물 처리비, 보조기층·프라임코트·택코트는 포함하지 않았습니다. <b>실제 견적은 현장 확인 후 안내합니다.</b></p>
+    </section>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="formula-title">
+  <h2 id="formula-title">계산식</h2>
+  <div class="formula">
+    <p>① <code>면적(㎡) = 길이(m) × 폭(m)</code></p>
+    <p>② <code>체적(㎥) = 면적(㎡) × 두께(cm) ÷ 100</code></p>
+    <p>③ <code>중량(t) = 체적(㎥) × 밀도(t/㎥)</code> — 다져진 아스콘 밀도는 <b>2.35 t/㎥</b>를 기준으로 하고, <b>2.3 ~ 2.4 t/㎥</b> 범위를 함께 표시합니다.</p>
+    <p>④ <code>덤프 대수 = 올림(중량 ÷ 적재량)</code> — 15톤·25톤 덤프 기준, 범위의 최솟값~최댓값으로 표시</p>
+    <p>⑤ <code>자재비 참고 = 중량(2.35 t/㎥ 기준) × 단가(원/톤)</code> — 부가세 포함</p>
+  </div>
+  <p class="table-note">예전에 실제로 문의하셨던 계산: <b>2km × 2m × 5cm = 4,000㎡ · 200㎥ → 약 470톤(460~480톤), 15톤 덤프 약 32대(31~32대), 25톤 약 19대(19~20대)</b>. 두께 5cm는 표층 1층 기준이며, 기층을 함께 깔면 기층 두께도 입력해 주세요.</p>
+</section>
+
+<section class="wrap section" aria-labelledby="check-title">
+  <h2 id="check-title">계산 검산 예시</h2>
+  <p class="desc">계산기와 같은 식으로 미리 계산해 둔 값입니다. 화면에서 입력값을 바꿔 직접 확인해 보세요.</p>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>입력 (길이×폭×표층 두께)</th><th class="num">면적</th><th class="num">체적</th><th class="num">중량(2.35)</th><th class="num">중량 범위(2.3~2.4)</th><th class="num">15t 덤프</th><th class="num">25t 덤프</th><th class="num">자재비 참고 (WC-2 166,000원/톤)</th></tr></thead>
+      <tbody>
+        <tr><td>2000m × 2m × 5cm</td><td class="num">4,000㎡</td><td class="num">200㎥</td><td class="num">470t</td><td class="num">460~480t</td><td class="num">32대 (31~32)</td><td class="num">19대 (19~20)</td><td class="num">78,020,000원</td></tr>
+        <tr><td>20m × 15m × 5cm</td><td class="num">300㎡</td><td class="num">15㎥</td><td class="num">35t</td><td class="num">35~36t</td><td class="num">3대</td><td class="num">2대</td><td class="num">5,851,500원</td></tr>
+        <tr><td>50m × 3m × 5cm</td><td class="num">150㎡</td><td class="num">7.5㎥</td><td class="num">18t</td><td class="num">17~18t</td><td class="num">2대</td><td class="num">1대</td><td class="num">2,925,750원</td></tr>
+        <tr><td>10m × 8m × 5cm</td><td class="num">80㎡</td><td class="num">4㎥</td><td class="num">9t</td><td class="num">9~10t</td><td class="num">1대</td><td class="num">1대</td><td class="num">1,560,400원</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">표의 중량·대수는 반올림 표시입니다. 실제 화면은 소수 첫째 자리까지, 덤프 대수는 올림으로 보여 줍니다. 예: 35.25t, 15톤 덤프 3대.</p>
+</section>
+
+<section class="wrap section" aria-labelledby="next-title">
+  <h2 id="next-title">다음 단계</h2>
+  <div class="info-grid">
+    <a class="info-card" href="prices.html">
+      <h3>배합별 단가 확인</h3>
+      <p>표층 WC-2, 기층 BB-2, 순환아스콘 단가와 출처·기준일을 확인하세요.</p>
+      <span class="go">아스콘 시세 →</span>
+    </a>
+    <a class="info-card" href="plants.html">
+      <h3>가까운 아스콘 공장</h3>
+      <p>운송 거리가 짧을수록 유리합니다. 경기·인천 공장 목록을 검색해 보세요.</p>
+      <span class="go">공장 찾기 →</span>
+    </a>
+    <a class="info-card" href="contact.html">
+      <h3>현장 견적 문의</h3>
+      <p>계산 결과를 문자로 정리해 보내거나, 전화로 현장 조건을 상담하세요.</p>
+      <span class="go">문의하기 →</span>
+    </a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>스카이포장중기</strong> · 아스콘 포장 시공 · 포장장비 임대<br>
+      전화·문자 <a href="tel:01039226665">010-3922-6665</a> · 도메인 <strong>아스콘포장.com</strong><br>
+      네이버 블로그 <a href="https://blog.naver.com/tv2tv" target="_blank" rel="noopener">blog.naver.com/tv2tv ↗</a>
+      <!-- 사업자 정보 자리 (확인 후 기재): 사업자등록번호 · 대표자명 · 사업장 주소 · 이메일
+      <br>사업자등록번호 000-00-00000 · 대표자 ○○○ · 주소 ○○○ · 이메일 ○○○ -->
+    </div>
+    <div>
+      <div class="footer-links">
+        <a href="prices.html">아스콘 시세</a>
+        <a href="calculator.html">물량 계산기</a>
+        <a href="plants.html">아스콘 공장</a>
+        <a href="equipment.html">보유장비</a>
+        <a href="photos.html">시공사진</a>
+        <a href="guide.html">포장 가이드</a>
+        <a href="contact.html">문의</a>
+      </div>
+      <p class="note" style="margin-top:8px">시세·공장 정보는 조달청 나라장터, 한국산업단지공단 등 공개 자료를 바탕으로 하며 각 페이지에 기준일을 표시합니다. 실제 견적·단가는 현장 확인 후 안내합니다.</p>
+      <small>© <span data-year>2026</span> 스카이포장중기 SKY PAVING</small>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-contact" aria-label="빠른 문의">
+  <a href="tel:01039226665">전화 상담 010-3922-6665</a>
+  <a href="sms:01039226665">문자 문의</a>
+</div>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/calculator.js"></script>
+</body>
+</html>

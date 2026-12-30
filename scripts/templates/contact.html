@@ -1,0 +1,89 @@
+<div class="wrap">
+  <nav class="crumb" aria-label="위치"><a href="index.html">홈</a> › 문의</nav>
+  <header class="page-head">
+    <p class="eyebrow"><span></span>문의 · 전화·문자 상담</p>
+    <h1>현장 이야기, 들려주세요</h1>
+    <p class="lead">아스콘 포장 시공과 포장장비 임대를 전화·문자로 상담합니다. 사진 한 장과 위치만 있어도 좋습니다. 모르는 항목은 비워두셔도 됩니다.</p>
+  </header>
+</div>
+
+<section class="wrap section" aria-labelledby="contact-title">
+  <h2 id="contact-title" class="sr-only">연락처와 준비물</h2>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <p class="eyebrow" style="color:var(--lime)"><span></span>CONTACT</p>
+      <h2><a href="tel:01039226665">010-3922-6665</a></h2>
+      <p>스카이포장중기 · 아스콘 포장 시공 · 미니피니셔 등 장비 임대 · 견적 상담</p>
+      <div class="btn-row">
+        <a class="btn primary" href="tel:01039226665">전화 010-3922-6665</a>
+        <a class="btn light-outline" href="sms:01039226665">문자 문의</a>
+      </div>
+      <div class="btn-row" style="margin-top:8px">
+        <button type="button" class="btn light-outline small" data-copy-phone="010-3922-6665">전화번호 복사</button>
+        <a class="btn light-outline small" href="https://blog.naver.com/tv2tv" target="_blank" rel="noopener">네이버 블로그 ↗</a>
+      </div>
+      <p style="margin-top:12px;font-size:12.5px">사진은 문자에 직접 첨부해 주세요. 현장 전경·진입로 사진과 희망 작업일이 있으면 상담이 빠릅니다.</p>
+    </div>
+
+    <div>
+      <h3 style="font-size:18px;margin-bottom:8px">문의 전에 준비하면 좋은 것</h3>
+      <ul class="checklist">
+        <li><span class="ck">✓</span><div><b>현장 위치</b><small>지번·도로명 주소 또는 지도 위치. 공유 링크도 좋습니다.</small></div></li>
+        <li><span class="ck">✓</span><div><b>현장 사진</b><small>전체 전경 1장, 장비가 들어오는 진입로 1장, 가까이에서 찍은 1장.</small></div></li>
+        <li><span class="ck">✓</span><div><b>면적과 희망 두께</b><small>길이×폭(또는 면적), 표층·기층 두께. 모르면 '미정'이라고 적어 주세요.</small></div></li>
+        <li><span class="ck">✓</span><div><b>차량·장비 진입 조건</b><small>진입로 폭과 높이 제한, 대형 덤프·미니피니셔가 들어갈 수 있는지.</small></div></li>
+        <li><span class="ck">✓</span><div><b>기존 포장 상태</b><small>새로 까는 곳(흙·골재), 덧씌우기, 부분 보수(파손 부위)인지.</small></div></li>
+        <li><span class="ck">✓</span><div><b>희망 작업일 · 필요 장비</b><small>언제쯤 하는지, 미니피니셔 등 장비 임대가 필요한지.</small></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="form-title">
+  <h2 id="form-title">문자 문의 내용 만들기</h2>
+  <p class="desc">아래에 아는 것만 적으면 문자로 보낼 내용을 정리해 드립니다. <b>입력만으로는 접수되지 않습니다.</b> 만들어진 내용을 복사해 문자앱에 붙여넣고 사진을 첨부해 전송해 주세요.</p>
+  <form id="inquiry" class="inquiry-form">
+    <div class="field">
+      <label for="service">문의 종류</label>
+      <select id="service">
+        <option>아스콘 포장 시공·견적 상담</option>
+        <option>미니피니셔 임대 상담</option>
+        <option>장비 임대·배차 상담</option>
+        <option>기타 현장 상담</option>
+      </select>
+    </div>
+    <div class="pair">
+      <div class="field"><label for="location">현장 위치 <small>선택</small></label><input id="location" autocomplete="off" placeholder="시·군·구 또는 주소" maxlength="120"></div>
+      <div class="field"><label for="date">희망 작업일 <small>선택</small></label><input id="date" type="date"></div>
+    </div>
+    <div class="field">
+      <label for="size">현장 규모 <small>선택</small></label>
+      <input id="size" autocomplete="off" placeholder="예: 20m × 15m, 표층 5cm / 면적 300㎡" maxlength="120">
+    </div>
+    <div class="field">
+      <label for="details">내용 <small>선택</small></label>
+      <textarea id="details" rows="3" maxlength="1000" placeholder="기존 포장 상태, 차량 진입, 필요한 장비, 작업 시기 등을 적어 주세요."></textarea>
+    </div>
+    <button class="btn dark" type="submit">문자 문의 내용 만들기 →</button>
+    <p class="note" style="margin-top:6px">입력한 내용은 서버로 전송되지 않고 이 휴대폰 안에서만 정리됩니다.</p>
+    <div id="inquiry-result" class="inquiry-result" hidden>
+      <h3 style="font-size:16px;margin-bottom:6px">보낼 문의 내용</h3>
+      <label class="sr-only" for="result-text">만들어진 문의 내용</label>
+      <textarea id="result-text" rows="7" readonly></textarea>
+      <div class="btn-row" style="margin-top:8px">
+        <button type="button" class="btn outline" id="copy-inquiry">내용 복사</button>
+        <a class="btn dark" id="send-sms" href="sms:01039226665">문자앱 열기 ↗</a>
+      </div>
+      <p class="note" style="margin-top:6px">문자앱에서 사진을 첨부한 뒤 전송해 주세요.</p>
+    </div>
+  </form>
+</section>
+
+<section class="wrap section" aria-labelledby="after-title">
+  <h2 id="after-title">문의하면 이렇게 진행됩니다</h2>
+  <ol class="steps">
+    <li><h3>현장 조건 확인</h3><p>보내주신 사진·위치·치수로 작업 범위와 필요한 장비를 확인합니다.</p></li>
+    <li><h3>견적·일정 안내</h3><p>자재 물량, 장비 구성, 운송 조건을 정리해 견적과 가능한 작업일을 안내합니다.</p></li>
+    <li><h3>일정 확정·작업</h3><p>날씨와 현장 조건을 확인한 뒤 일정을 확정하고 작업합니다.</p></li>
+  </ol>
+</section>

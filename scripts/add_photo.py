@@ -132,6 +132,12 @@ def main():
     # 맨 위에 추가 (입력 순서 유지)
     photos[0:0] = new_entries
     DATA.write_text(json.dumps(photos, ensure_ascii=False, indent=1), encoding='utf-8')
+    # v2: 스크립트 태그용 data/photos.js 도 함께 갱신 (file:// 에서도 사진이 보이도록)
+    (DATA.parent / 'photos.js').write_text(
+        '/* data/photos.json → 스크립트 태그용 (file:// 에서도 열리도록) */\nwindow.SKY_PHOTOS = '
+        + json.dumps(photos, ensure_ascii=False) + ';\n',
+        encoding='utf-8',
+    )
 
     # sitemap lastmod 갱신
     if SITEMAP.exists():

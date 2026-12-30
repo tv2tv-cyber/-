@@ -1,0 +1,758 @@
+{
+ "source": "한국산업단지공단 공장 등록정보 기반 공개 목록(아스콘.com 공장 찾기에서 2026-12-30 조회)",
+ "retrieved": "2026-12-30",
+ "regions": {
+  "경기": 58,
+  "인천": 25,
+  "서울": 0
+ },
+ "plants": [
+  {
+   "region": "경기",
+   "name": "경기아스콘산업(주)",
+   "area": "포천시 화현면",
+   "note": "",
+   "tel": "031-533-2090",
+   "tel_href": "tel:0315332090",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)공영사 하남시",
+   "area": "풍산동",
+   "note": "레미콘.아스콘",
+   "tel": "02-6213-6412",
+   "tel_href": "tel:0262136412",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)공영사 광주시",
+   "area": "초월읍",
+   "note": "",
+   "tel": "031-798-9070",
+   "tel_href": "tel:0317989070",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)금강",
+   "area": "안성시 원곡면",
+   "note": "레미콘, 아스콘",
+   "tel": "031-656-7000",
+   "tel_href": "tel:0316567000",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "금강환경산업(주)",
+   "area": "이천시 모가면",
+   "note": "순환아스콘",
+   "tel": "",
+   "tel_href": "",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "남부산업(주)",
+   "area": "화성시 만세구 향남읍",
+   "note": "",
+   "tel": "031-353-9926",
+   "tel_href": "tel:0313539926",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)다성",
+   "area": "이천시 백사면",
+   "note": "가열 아스콘, 상온아스콘",
+   "tel": "031-632-3046",
+   "tel_href": "tel:0316323046",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)대광아스콘",
+   "area": "여주시 가남읍",
+   "note": "아스콘, 상온 아스콘",
+   "tel": "031-883-1152",
+   "tel_href": "tel:0318831152",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "대림아스콘(주)",
+   "area": "용인시 처인구 남사읍",
+   "note": "",
+   "tel": "031-323-0437",
+   "tel_href": "tel:0313230437",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)대성아스콘",
+   "area": "양주시 광적면",
+   "note": "",
+   "tel": "031-871-0050",
+   "tel_href": "tel:0318710050",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)대원아스콘",
+   "area": "파주시 광탄면",
+   "note": "아스콘제조",
+   "tel": "031-941-0871",
+   "tel_href": "tel:0319410871",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "대한아스콘(주)",
+   "area": "화성시 만세구 남양읍",
+   "note": "",
+   "tel": "031-357-5871",
+   "tel_href": "tel:0313575871",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "대화페인트공업(주)",
+   "area": "안산시 단원구 성곡동",
+   "note": "도로 표지 도료용 유리알 외, 기타 석유정제물, 일반용 도료, 아스팔트 콘크리트, 탄소섬유, 비금속 광물제품, 증류기 외, 그 외 기타 일반 목적용 기계",
+   "tel": "031-491-2041",
+   "tel_href": "tel:0314912041",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)동녘",
+   "area": "양주시 광적면",
+   "note": "",
+   "tel": "031-871-1028",
+   "tel_href": "tel:0318711028",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)드림아스콘",
+   "area": "부천시 오정구 삼정동",
+   "note": "",
+   "tel": "032-678-0081",
+   "tel_href": "tel:0326780081",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)만아 동북공장",
+   "area": "포천시 내촌면",
+   "note": "",
+   "tel": "031-536-5111",
+   "tel_href": "tel:0315365111",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "방태산업(주)",
+   "area": "광주시 초월읍",
+   "note": "아스콘, 재생아스콘",
+   "tel": "031-798-9075",
+   "tel_href": "tel:0317989075",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)삼광아스콘",
+   "area": "여주시 강천면",
+   "note": "",
+   "tel": "031-884-2981",
+   "tel_href": "tel:0318842981",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "삼덕산업(주)",
+   "area": "평택시 세교동",
+   "note": "아스콘, 레미콘",
+   "tel": "031-657-5100",
+   "tel_href": "tel:0316575100",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "삼덕산업(주) -광주공장",
+   "area": "광주시 추자동",
+   "note": "",
+   "tel": "031-766-2217",
+   "tel_href": "tel:0317662217",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)삼성",
+   "area": "안성시 원곡면",
+   "note": "레미콘, 아스콘",
+   "tel": "031-656-7001",
+   "tel_href": "tel:0316567001",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "서경아스콘(주)안성지점",
+   "area": "안성시 금광면",
+   "note": "",
+   "tel": "031-672-6214",
+   "tel_href": "tel:0316726214",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "소원아스콘(주)",
+   "area": "양주시 은현면",
+   "note": "",
+   "tel": "031-861-2280",
+   "tel_href": "tel:0318612280",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)신성아스콘",
+   "area": "화성시 만세구 팔탄면",
+   "note": "천연석유아스팔트, 건설용아스팔트",
+   "tel": "031-354-8500",
+   "tel_href": "tel:0313548500",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "신흥아스콘(주)",
+   "area": "파주시",
+   "note": "",
+   "tel": "031-945-2316",
+   "tel_href": "tel:0319452316",
+   "closed": true
+  },
+  {
+   "region": "경기",
+   "name": "(주)씨에스",
+   "area": "연천군 청산면",
+   "note": "콘크리트수로관, 상온 아스콘",
+   "tel": "031-832-7100",
+   "tel_href": "tel:0318327100",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)아스콘플러스",
+   "area": "파주시 월롱면",
+   "note": "",
+   "tel": "031-945-3381",
+   "tel_href": "tel:0319453381",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "안성산업(주)",
+   "area": "안성시 보개면",
+   "note": "",
+   "tel": "031-672-8993",
+   "tel_href": "tel:0316728993",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)에스에이치산하인더스트리",
+   "area": "남양주시 와부읍",
+   "note": "비금속광물분쇄, 레미콘, 아스콘, 골재",
+   "tel": "031-576-4545",
+   "tel_href": "tel:0315764545",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "에스와이삼양아스콘(주)",
+   "area": "양주시 광적면",
+   "note": "",
+   "tel": "031-837-0581",
+   "tel_href": "tel:0318370581",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "주식회사 엔페이브",
+   "area": "용인시 처인구 남동",
+   "note": "콘크리트 보수용 도장형 모르타르, 도로보수용 미끄럼 방지 아스팔트 혼합물",
+   "tel": "031-332-2518",
+   "tel_href": "tel:0313322518",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "영일물산(주)",
+   "area": "용인시 처인구 백암면",
+   "note": "",
+   "tel": "02-742-9287",
+   "tel_href": "tel:027429287",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "용인아스콘(주)",
+   "area": "용인시 기흥구 상하동",
+   "note": "",
+   "tel": "031-283-2604",
+   "tel_href": "tel:0312832604",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "우리도시개발(주)",
+   "area": "안성시 원곡면",
+   "note": "레미콘, 아스콘/순환(재활용)아스콘",
+   "tel": "031-657-9911",
+   "tel_href": "tel:0316579911",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "우리아스콘(주)",
+   "area": "화성시 만세구 팔탄면",
+   "note": "",
+   "tel": "031-357-5871",
+   "tel_href": "tel:0313575871",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)원클린",
+   "area": "이천시 부발읍",
+   "note": "아스팔트 콘크리트, 혼합제품 제조업",
+   "tel": "031-633-1118",
+   "tel_href": "tel:0316331118",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "일진기업(주)",
+   "area": "양평군 양서면",
+   "note": "",
+   "tel": "031-773-2270",
+   "tel_href": "tel:0317732270",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "제일산업개발(주)",
+   "area": "안양시 만안구 석수동",
+   "note": "",
+   "tel": "031-472-7351",
+   "tel_href": "tel:0314727351",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)청광",
+   "area": "용인시 처인구 모현읍",
+   "note": "레미콘, 아스콘",
+   "tel": "031-334-8105",
+   "tel_href": "tel:0313348105",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "청산아스콘(주)",
+   "area": "연천군 청산면",
+   "note": "아스팔트 콘크리트, 혼합제품",
+   "tel": "031-835-0511",
+   "tel_href": "tel:0318350511",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)태경아스콘",
+   "area": "안성시 서운면",
+   "note": "",
+   "tel": "031-672-0390",
+   "tel_href": "tel:0316720390",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "태인아스콘(주)",
+   "area": "포천시 가산면",
+   "note": "",
+   "tel": "031-544-5175",
+   "tel_href": "tel:0315445175",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)태창",
+   "area": "파주시 월롱면",
+   "note": "",
+   "tel": "031-943-7611",
+   "tel_href": "tel:0319437611",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "태창산업(주)",
+   "area": "여주시 북내면",
+   "note": "",
+   "tel": "031-884-3580",
+   "tel_href": "tel:0318843580",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "태형기업(주) 화성시 효행구",
+   "area": "정남면",
+   "note": "아스팔트제품, 레미콘",
+   "tel": "031-354-6660",
+   "tel_href": "tel:0313546660",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "태형기업(주) 양주시",
+   "area": "남면",
+   "note": "아스콘, 골재, 아스콘레미콘",
+   "tel": "031-868-6660",
+   "tel_href": "tel:0318686660",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "평화아스콘(주)",
+   "area": "포천시 동교동",
+   "note": "",
+   "tel": "031-544-4774",
+   "tel_href": "tel:0315444774",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)포이닉스",
+   "area": "여주시 흥천면",
+   "note": "",
+   "tel": "031-888-5530",
+   "tel_href": "tel:0318885530",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "하나아스콘 주식회사",
+   "area": "용인시 처인구 이동읍",
+   "note": "",
+   "tel": "031-321-6100",
+   "tel_href": "tel:0313216100",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "하나아스콘(주) 화성사업소",
+   "area": "화성시 만세구 양감면",
+   "note": "",
+   "tel": "031-352-7066",
+   "tel_href": "tel:0313527066",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "하나케이주식회사",
+   "area": "이천시 대월면",
+   "note": "",
+   "tel": "031-632-8888",
+   "tel_href": "tel:0316328888",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)한결아스콘",
+   "area": "화성시 효행구 정남면",
+   "note": "",
+   "tel": "031-807-7225-3",
+   "tel_href": "tel:03180772253",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "한석아스콘(주)",
+   "area": "안성시 양성면",
+   "note": "",
+   "tel": "031-671-5101",
+   "tel_href": "tel:0316715101",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)현대아스콘",
+   "area": "양주시 남면",
+   "note": "아스콘, 모래",
+   "tel": "031-867-3833",
+   "tel_href": "tel:0318673833",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "현대환경(주)",
+   "area": "여주시 가남읍",
+   "note": "",
+   "tel": "031-881-1300",
+   "tel_href": "tel:0318811300",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)현창기업 의왕공장",
+   "area": "의왕시 고천동",
+   "note": "",
+   "tel": "031-689-5781",
+   "tel_href": "tel:0316895781",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "(주)협신",
+   "area": "가평군 상면",
+   "note": "아스콘, 탄소섬유, 비금속 광물제품, 석유정제품",
+   "tel": "031-585-5511",
+   "tel_href": "tel:0315855511",
+   "closed": false
+  },
+  {
+   "region": "경기",
+   "name": "주식회사 호성 (제1공장)",
+   "area": "포천시 가산면",
+   "note": "아스콘, 재생아스콘",
+   "tel": "031-544-9009",
+   "tel_href": "tel:0315449009",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "강원아스콘산업 주식회사",
+   "area": "미추홀구 학익동",
+   "note": "",
+   "tel": "",
+   "tel_href": "",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)검단아스콘",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-719-7000",
+   "tel_href": "tel:0327197000",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "금강레미콘(주)(검단1지점)",
+   "area": "검단구 오류동",
+   "note": "아스콘, 골재",
+   "tel": "032-578-9900",
+   "tel_href": "tel:0325789900",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "금강아스콘(주)",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-583-5660",
+   "tel_href": "tel:0325835660",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "금강에이치에스(주) · 서부아스콘(주)",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-583-5660",
+   "tel_href": "tel:0325835660",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)누보켐 검단",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-517-0080",
+   "tel_href": "tel:0325170080",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)누보켐 인천",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-517-5500",
+   "tel_href": "tel:0325175500",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "대신실업(주) · 대신피씨티(주)",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-887-9001",
+   "tel_href": "tel:0328879001",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "동서에너지(주)",
+   "area": "옹진군 백령면",
+   "note": "레미콘, 아스콘",
+   "tel": "032-425-5209",
+   "tel_href": "tel:0324255209",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)동인레미콘",
+   "area": "검단구 오류동",
+   "note": "레미콘, 콘크리트 타일, 아스콘, 아스팔트, 비금속 광물",
+   "tel": "032-563-9000",
+   "tel_href": "tel:0325639000",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)반도유스콘",
+   "area": "서해구 석남동",
+   "note": "레미콘, 아스콘",
+   "tel": "032-575-5381",
+   "tel_href": "tel:0325755381",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)삼덕",
+   "area": "검단구 오류동",
+   "note": "레미콘, 아스콘",
+   "tel": "032-564-2400",
+   "tel_href": "tel:0325642400",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "삼덕유화(주)",
+   "area": "검단구 오류동",
+   "note": "아스콘, 재생아스콘, 비철, 고철",
+   "tel": "032-564-8071",
+   "tel_href": "tel:0325648071",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "선화산업(주)",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-719-7211",
+   "tel_href": "tel:0327197211",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "에스지이(주)",
+   "area": "서해구 석남동",
+   "note": "",
+   "tel": "032-574-6525",
+   "tel_href": "tel:0325746525",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "에스지이(주) 경인아스콘지점",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-525-4200",
+   "tel_href": "tel:0325254200",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "인성에이앤티(주) 인천공장",
+   "area": "검단구 오류동",
+   "note": "아스팔트콘크리트, 유화아스팔트",
+   "tel": "032-590-1200",
+   "tel_href": "tel:0325901200",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)인우이엔씨 인천공장",
+   "area": "검단구 오류동",
+   "note": "",
+   "tel": "032-590-1205",
+   "tel_href": "tel:0325901205",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "인천국제공항공사(신공항아스콘(주))",
+   "area": "영종구 운서동",
+   "note": "",
+   "tel": "032-741-2311",
+   "tel_href": "tel:0327412311",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "인천국제공항공사(영종아스콘(주))",
+   "area": "영종구 운서동",
+   "note": "",
+   "tel": "032-741-2311",
+   "tel_href": "tel:0327412311",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)인천아스콘",
+   "area": "서해구 석남동",
+   "note": "",
+   "tel": "032-574-4414",
+   "tel_href": "tel:0325744414",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "(주)인천테크",
+   "area": "서해구 석남동",
+   "note": "",
+   "tel": "032-572-1331",
+   "tel_href": "tel:0325721331",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "제일산업개발(주)",
+   "area": "검단구 당하동",
+   "note": "",
+   "tel": "032-565-3071",
+   "tel_href": "tel:0325653071",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "투인산업(주)",
+   "area": "인천 검단구",
+   "note": "아스콘(아스팔트제품), 등기구",
+   "tel": "032-564-6907",
+   "tel_href": "tel:0325646907",
+   "closed": false
+  },
+  {
+   "region": "인천",
+   "name": "한밭산업(주)",
+   "area": "서해구 가좌동",
+   "note": "아스콘, 레미콘",
+   "tel": "032-582-6044",
+   "tel_href": "tel:0325826044",
+   "closed": false
+  }
+ ]
+}
